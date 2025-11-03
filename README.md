@@ -3,9 +3,9 @@ Local Area Network Speed Testing Tool
 ****
 | Author  |
 | ---------- |
-| Emma Gong (1007819951) |
-| Haoqian Zhang (1007737175) |
-| JiaQi(Rebecca) Huang (1008155746) |
+| Emma Gong  |
+| Haoqian Zhang  |
+| JiaQi(Rebecca) Huang |
 ****
 A Local Area Network (LAN) Speed Testing Tool is designed to measure and analyze the round trip time and bandwidth within a LAN environment. It evaluates the performance in the network within a certain number of host. Such network will include host, switch, controller, etc.  This tool is essential for network administrators and IT professionals to identify bottlenecks, optimize network configurations, and ensure efficient data transmission across the network. By providing detailed insights into network performance, a LAN Speed Testing Tool helps in maintaining optimal network health and supports troubleshooting efforts. 
 
